@@ -119,7 +119,9 @@ function Envelope({ opening }: { opening: boolean }) {
         style={{ backgroundImage: 'linear-gradient(180deg, color-mix(in oklab, var(--wine) 92%, var(--maroon)), var(--wine))' }}
       />
       <div className="absolute inset-x-0 bottom-4 z-20 flex justify-center">
-        <span className="font-serif text-xs uppercase tracking-[0.4em] text-gold/70">With love</span>
+        <span className="whitespace-nowrap font-serif text-[clamp(0.625rem,2.5vw,0.75rem)] uppercase tracking-[clamp(0.12em,1vw,0.4em)] text-gold/70">
+          With love
+        </span>
       </div>
 
       <motion.div

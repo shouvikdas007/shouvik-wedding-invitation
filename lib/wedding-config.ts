@@ -47,7 +47,7 @@ export const weddingConfig = {
   },
 
   intro: {
-    blessing: 'শুভ সূচনা',
+    blessing: 'বধূবরণ',
     invitationLine:
       'Together with our families, we request the pleasure of your gracious presence at our Wedding Reception.',
   },
