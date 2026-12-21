@@ -1,0 +1,176 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+@import 'shadcn/tailwind.css';
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-serif: var(--font-cormorant), 'Cormorant Garamond', Georgia, serif;
+  --font-sans: var(--font-bengali), 'Noto Serif Bengali', Georgia, serif;
+
+  --color-wine: var(--wine);
+  --color-maroon: var(--maroon);
+  --color-gold: var(--gold);
+  --color-ivory: var(--ivory);
+  --color-champagne: var(--champagne);
+
+  --color-ring: var(--ring);
+  --color-input: var(--input);
+  --color-border: var(--border);
+  --color-destructive: var(--destructive);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-accent: var(--accent);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-muted: var(--muted);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-secondary: var(--secondary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-primary: var(--primary);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-popover: var(--popover);
+  --color-card-foreground: var(--card-foreground);
+  --color-card: var(--card);
+  --color-foreground: var(--foreground);
+  --color-background: var(--background);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+}
+
+:root {
+  color-scheme: light;
+  --wine: #5a1728;
+  --maroon: #2a0a12;
+  --gold: #c5a15b;
+  --ivory: #fff8ed;
+  --champagne: #e8d8b8;
+
+  --background: var(--ivory);
+  --foreground: var(--maroon);
+  --card: var(--ivory);
+  --card-foreground: var(--maroon);
+  --popover: var(--ivory);
+  --popover-foreground: var(--maroon);
+  --primary: var(--wine);
+  --primary-foreground: var(--ivory);
+  --secondary: var(--champagne);
+  --secondary-foreground: var(--maroon);
+  --muted: var(--champagne);
+  --muted-foreground: color-mix(in oklab, var(--maroon) 72%, var(--ivory));
+  --accent: var(--gold);
+  --accent-foreground: var(--maroon);
+  --destructive: #9b2c2c;
+  --border: color-mix(in oklab, var(--gold) 55%, transparent);
+  --input: color-mix(in oklab, var(--gold) 60%, transparent);
+  --ring: var(--gold);
+  --radius: 0.5rem;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+  ::selection {
+    background: var(--gold);
+    color: var(--maroon);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@utility text-gold-sheen {
+  background: linear-gradient(110deg, #a8843f 0%, #e9d29a 35%, #c5a15b 55%, #f3e3b6 70%, #a8843f 100%);
+  background-size: 200% 100%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Subtle repeating Bengali arch (jharokha) lattice used on dark sections. */
+@utility bg-arches {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='80' viewBox='0 0 64 80'%3E%3Cg fill='none' stroke='%23c5a15b' stroke-opacity='0.14' stroke-width='1'%3E%3Cpath d='M8 80V36a24 24 0 0 1 48 0v44'/%3E%3Cpath d='M16 80V38a16 16 0 0 1 32 0v42'/%3E%3Ccircle cx='32' cy='8' r='2'/%3E%3C/g%3E%3C/svg%3E");
+  background-size: 64px 80px;
+}
+
+@utility bg-paper {
+  background-image: radial-gradient(circle at 1px 1px, color-mix(in oklab, var(--gold) 22%, transparent) 1px, transparent 0);
+  background-size: 22px 22px;
+}
+
+@keyframes petal-fall {
+  0% {
+    transform: translate3d(0, -10vh, 0) rotate(0deg);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.85;
+  }
+  90% {
+    opacity: 0.7;
+  }
+  100% {
+    transform: translate3d(var(--drift, 40px), 110vh, 0) rotate(var(--spin, 360deg));
+    opacity: 0;
+  }
+}
+
+@keyframes sparkle {
+  0%,
+  100% {
+    opacity: 0;
+    transform: scale(0.4);
+  }
+  50% {
+    opacity: 0.9;
+    transform: scale(1);
+  }
+}
+
+@keyframes sheen {
+  to {
+    background-position: -200% 0;
+  }
+}
+
+@keyframes slow-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-petal {
+  animation: petal-fall var(--duration, 18s) linear var(--delay, 0s) infinite;
+}
+.animate-sparkle {
+  animation: sparkle var(--duration, 4s) ease-in-out var(--delay, 0s) infinite;
+}
+.animate-sheen {
+  animation: sheen 6s linear infinite;
+}
+.animate-slow-spin {
+  animation: slow-spin 120s linear infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-petal,
+  .animate-sparkle,
+  .animate-sheen,
+  .animate-slow-spin {
+    animation: none;
+  }
+  .animate-petal {
+    display: none;
+  }
+}
