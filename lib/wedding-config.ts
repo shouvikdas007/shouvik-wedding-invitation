@@ -13,11 +13,7 @@ export const weddingConfig = {
     parents: 'Daughter of Mr. Gouranga Das & Mrs. Kamala Das',
     description:
       'A lover of Rabindrasangeet, old Kolkata bookshops and monsoon evenings. She believes every story worth telling begins with a cup of tea and an open window.',
-<<<<<<< HEAD
     image: '/images/atreyee.png',
-=======
-    image: '/images/bride.png',
->>>>>>> a7c8c704a48f83067b99c91ff4faa052d848672c
     imageAlt: 'Portrait of the bride in a red Banarasi saree with traditional gold jewellery',
   },
   groom: {
@@ -28,11 +24,7 @@ export const weddingConfig = {
     parents: 'Son of Mr. Dibyendu Das & Mrs. Subrata Das',
     description:
       'An architect who sketches the city on napkins and never says no to a plate of kosha mangsho. Gentle, curious and endlessly devoted to the people he loves.',
-<<<<<<< HEAD
     image: '/images/shouvikdas.png',
-=======
-    image: '/images/groom.png',
->>>>>>> a7c8c704a48f83067b99c91ff4faa052d848672c
     imageAlt: 'Portrait of the groom in an ivory silk panjabi and white shola topor',
   },
 
@@ -79,13 +71,8 @@ export const weddingConfig = {
   },
 
   gallery: [
-<<<<<<< HEAD
     { src: '/images/couple2.png', alt: 'Somewhere between the river and the sky, we found our forever.', layout: 'feature' },
     { src: '/images/couple1.png', alt: 'The bride covering her face with betel leaves during shubho drishti', layout: 'tall' },
-=======
-    { src: '/images/gallery-2.png', alt: 'The couple in the courtyard of a heritage Kolkata mansion at golden hour', layout: 'wide' },
-    { src: '/images/gallery-3.png', alt: 'The bride covering her face with betel leaves during shubho drishti', layout: 'tall' },
->>>>>>> a7c8c704a48f83067b99c91ff4faa052d848672c
     { src: '/images/gallery-1.png', alt: 'Close-up of the couple holding hands, the bride wearing alta and shankha pola', layout: 'square' },
     { src: '/images/gallery-4.png', alt: 'Bengali wedding details: shola topor, conch shell, alta and flowers', layout: 'square' },
     { src: '/images/gallery-5.png', alt: 'The couple laughing together along a riverside ghat at dusk', layout: 'wide' },
@@ -102,11 +89,7 @@ export const weddingConfig = {
      * Optional path to an audio file in /public (e.g. "/audio/shehnai.mp3").
      * When empty, a soft generative tanpura-and-flute melody is synthesised in the browser.
      */
-<<<<<<< HEAD
     src: '/audios/backgroundMusic.mp3',
-=======
-    src: '',
->>>>>>> a7c8c704a48f83067b99c91ff4faa052d848672c
   },
 
   rsvp: {
