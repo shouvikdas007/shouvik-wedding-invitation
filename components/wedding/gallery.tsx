@@ -10,17 +10,17 @@ import { SectionHeading } from './ornaments'
 import { Reveal } from './reveal'
 
 const layoutClasses = {
-  feature: 'col-span-2 row-span-2 md:col-span-4 md:row-span-2',
-  tall: 'md:col-span-2 md:row-span-2',
-  square: 'md:col-span-2',
-  wide: 'col-span-2 md:col-span-4',
+  feature: 'col-span-2 sm:col-span-4 sm:row-span-2',
+  tall: 'row-span-2 sm:col-span-2 sm:row-span-3',
+  square: 'row-span-2 sm:col-span-2',
+  wide: 'col-span-2 sm:col-span-4',
 } as const
 
 const sizes = {
-  feature: '(min-width: 768px) 66vw, 100vw',
-  tall: '(min-width: 768px) 33vw, 50vw',
-  square: '(min-width: 768px) 33vw, 50vw',
-  wide: '(min-width: 768px) 66vw, 100vw',
+  feature: '(min-width: 1024px) 66vw, 100vw',
+  tall: '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 50vw',
+  square: '(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 50vw',
+  wide: '(min-width: 1024px) 66vw, 100vw',
 } as const
 
 export function Gallery() {
@@ -56,13 +56,13 @@ export function Gallery() {
   }, [active, close, step])
 
   return (
-    <section aria-labelledby="gallery-title" className="relative bg-maroon bg-arches px-4 py-24 md:px-6 md:py-32">
-      <div className="mx-auto flex max-w-7xl flex-col gap-14">
+    <section aria-labelledby="gallery-title" className="relative bg-maroon bg-arches px-4 py-16 sm:px-6 sm:py-20 lg:py-32">
+      <div className="mx-auto flex max-w-7xl flex-col gap-10 sm:gap-12 lg:gap-14">
         <Reveal>
           <SectionHeading id="gallery-title" eyebrow="Moments" title="Our Story in Frames" bengali="স্মৃতির পাতা" tone="dark" />
         </Reveal>
 
-        <ul className="grid auto-rows-[180px] grid-flow-dense grid-cols-2 gap-3 md:auto-rows-[240px] md:grid-cols-6 md:gap-4">
+        <ul className="grid auto-rows-[minmax(140px,40vw)] grid-flow-dense grid-cols-2 gap-3 sm:auto-rows-[minmax(180px,22vw)] sm:grid-cols-4 sm:gap-4 lg:auto-rows-[240px] lg:grid-cols-6">
           {images.map((image, i) => (
             <li key={image.src} className={cn(layoutClasses[image.layout])}>
               <Reveal delay={(i % 3) * 0.1} className="h-full">

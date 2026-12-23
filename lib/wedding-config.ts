@@ -11,8 +11,8 @@ export const weddingConfig = {
     fullName: 'Atreyee',
     initial: 'A',
     parents: 'Daughter of Mr. Gouranga Das & Mrs. Kamala Das',
-    description:
-      'A lover of Rabindrasangeet, old Kolkata bookshops and monsoon evenings. She believes every story worth telling begins with a cup of tea and an open window.',
+    description: `কখনও রবীন্দ্রসঙ্গীতের সুরে, কখনও প্রিয় বইয়ের পাতায়, আবার কখনও এক পশলা বৃষ্টির মায়ায় খুঁজে পায় জীবনের সৌন্দর্য। সহজ-সরল ভালো লাগা, মিষ্টি হাসি আর গভীর অনুভূতিতে সাজানো তার ছোট্ট জগৎ।
+                  ভালোবাসা, বিশ্বাস আর একসঙ্গে পথ চলার স্বপ্ন নিয়ে এবার সে অপেক্ষায় জীবনের এক নতুন গল্পের সূচনার।`,
     image: '/images/atreyee.png',
     imageAlt: 'Portrait of the bride in a red Banarasi saree with traditional gold jewellery',
   },
@@ -22,8 +22,8 @@ export const weddingConfig = {
     fullName: 'Shouvik',
     initial: 'S',
     parents: 'Son of Mr. Dibyendu Das & Mrs. Subrata Das',
-    description:
-      'An architect who sketches the city on napkins and never says no to a plate of kosha mangsho. Gentle, curious and endlessly devoted to the people he loves.',
+    description: `স্বপ্ন দেখতে ভালোবাসে, ছোট ছোট মুহূর্তে আনন্দ খুঁজে পায়, আর আপনজনদের হাসিতেই খুঁজে পায় জীবনের সার্থকতা। একরাশ ভালোবাসা, কিছু না বলা স্বপ্ন আর নতুন দিনের প্রত্যাশা নিয়ে এবার সে পা রাখতে চলেছে জীবনের এক নতুন অধ্যায়ে।
+                  কিছু সম্পর্ক শব্দের চেয়েও গভীর, কিছু অনুভূতি ভাষার চেয়েও সুন্দর। সেই অনুভূতিকেই আজীবনের সঙ্গী করে পথ চলার অপেক্ষায় সে।`,
     image: '/images/shouvikdas.png',
     imageAlt: 'Portrait of the groom in an ivory silk panjabi and white shola topor',
   },
@@ -42,7 +42,9 @@ export const weddingConfig = {
     name: 'Hotel City Tower',
     heroName: 'Hotel City Tower, Burdwan',
     addressLines: ['85, G.T. Road', 'Burdwan, West Bengal 713101', 'India'],
-    /** Used for the embedded map and the navigation link. Use a precise address or "lat,lng". */
+    phoneNumbers: ['+91-8145180455', '+91-8001316691'],
+    mapCenter: '23.2418523,87.8679951',
+    /** Used for the navigation link. Use a precise address or "lat,lng". */
     mapQuery: 'Hotel City Tower, 85, G.T. Road, Burdwan, West Bengal 713101, India',
   },
 
@@ -75,8 +77,8 @@ export const weddingConfig = {
     { src: '/images/couple1.png', alt: 'The bride covering her face with betel leaves during shubho drishti', layout: 'tall' },
     { src: '/images/gallery-1.png', alt: 'Close-up of the couple holding hands, the bride wearing alta and shankha pola', layout: 'square' },
     { src: '/images/gallery-4.png', alt: 'Bengali wedding details: shola topor, conch shell, alta and flowers', layout: 'square' },
-    { src: '/images/gallery-5.png', alt: 'The couple laughing together along a riverside ghat at dusk', layout: 'wide' },
-    { src: '/images/gallery-6.png', alt: 'Reception hall decorated with tuberose garlands and brass lamps', layout: 'tall' },
+    { src: '/images/couple4.png', alt: 'Chasing dusk by the river, with my favorite view right beside me', layout: 'wide' },
+    { src: '/images/couple3.png', alt: 'Reception hall decorated with tuberose garlands and brass lamps', layout: 'tall' },
   ] as const,
 
   footer: {
@@ -117,6 +119,6 @@ export const formattedEvent = {
 }
 
 export const mapLinks = {
-  embed: `https://www.google.com/maps?q=${encodeURIComponent(weddingConfig.venue.mapQuery)}&output=embed`,
+  embed: `https://www.google.com/maps?q=${encodeURIComponent(weddingConfig.venue.mapCenter)}&z=15&output=embed`,
   directions: `https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(weddingConfig.venue.mapQuery)}`,
 }

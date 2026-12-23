@@ -22,7 +22,7 @@ export function Family() {
               সবিনয় নিবেদন
             </p>
             <h2 id="family-title" className="relative text-balance font-serif text-4xl font-light text-wine md:text-6xl">
-              An Invitation from the Groom&apos;s Family
+              A Celebration of Love
             </h2>
             <OrnamentDivider />
             <p className="relative max-w-2xl text-pretty font-serif text-xl italic leading-relaxed text-muted-foreground md:text-2xl">
@@ -39,7 +39,7 @@ export function Family() {
             </div>
 
             <p lang="bn" className="relative pt-4 font-sans text-lg text-wine">
-              আপনার সপরিবারে উপস্থিতি একান্ত কাম্য।
+              আপনার উপস্থিতি একান্ত কাম্য।
             </p>
           </div>
         </OrnateFrame>
