@@ -74,11 +74,11 @@ export const weddingConfig = {
 
   gallery: [
     { src: '/images/couple2.png', alt: 'Somewhere between the river and the sky, we found our forever.', layout: 'feature' },
-    { src: '/images/couple1.png', alt: 'The bride covering her face with betel leaves during shubho drishti', layout: 'tall' },
-    { src: '/images/gallery-1.png', alt: 'Close-up of the couple holding hands, the bride wearing alta and shankha pola', layout: 'square' },
-    { src: '/images/gallery-4.png', alt: 'Bengali wedding details: shola topor, conch shell, alta and flowers', layout: 'square' },
+    { src: '/images/couple1.png', alt: 'Better together, everywhere', layout: 'tall' },
+    { src: '/images/gallery-1.png', alt: 'শাঁখা-পলার চুড়িতে আর আলতার রঙে, সারাজীবনের গল্প', layout: 'square' },
+    { src: '/images/gallery-4.png', alt: 'পরম্পরার রঙে—শাঁখার ধ্বনি, আলতার ছোঁয়া আর টোপরের আলোয়', layout: 'square' },
     { src: '/images/couple4.png', alt: 'Chasing dusk by the river, with my favorite view right beside me', layout: 'wide' },
-    { src: '/images/couple3.png', alt: 'Reception hall decorated with tuberose garlands and brass lamps', layout: 'tall' },
+    { src: '/images/couple3.png', alt: 'আমাদের গল্পের আরও একটি সুন্দর পাতা', layout: 'tall' },
   ] as const,
 
   footer: {
